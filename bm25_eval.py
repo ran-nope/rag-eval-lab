@@ -3,11 +3,10 @@ import re
 import faiss
 from rank_bm25 import BM25Okapi
 from sentence_transformers import SentenceTransformer
-from chunk import load_chunks
+from chunk import load_chunks_sentences
 
 CHUNK_SIZE = 300
-chunks = load_chunks("data/attention.pdf",
-                     chunk_size=CHUNK_SIZE, overlap=CHUNK_SIZE // 6)
+chunks = load_chunks_sentences("data/attention.pdf", max_chars=300)
 texts = [c["text"] for c in chunks]
 
 
