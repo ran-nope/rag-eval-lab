@@ -1,0 +1,2 @@
+pip freeze | Select-String -Pattern "sentence-transformers|faiss-cpu|pypdf|numpy|rank-bm25|pytest|torch" | Out-File -Encoding utf8 requirements.txt
+cat requirements.txt

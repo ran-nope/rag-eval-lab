@@ -1,0 +1,194 @@
+[
+    {
+        "question": "What BLEU score did the model achieve on English to German translation?",
+        "pages": [
+            1,
+            8
+        ]
+    },
+    {
+        "question": "What BLEU score did the model achieve on English to French translation?",
+        "pages": [
+            1,
+            8
+        ]
+    },
+    {
+        "question": "How many attention heads does the model use?",
+        "pages": [
+            4,
+            5
+        ]
+    },
+    {
+        "question": "How is positional information added to the input embeddings?",
+        "pages": [
+            6
+        ]
+    },
+    {
+        "question": "Which optimizer was used for training and what were its beta values?",
+        "pages": [
+            7
+        ]
+    },
+    {
+        "question": "What dropout rate was applied during training?",
+        "pages": [
+            7
+        ]
+    },
+    {
+        "question": "How many layers are in the encoder and decoder stacks?",
+        "pages": [
+            3
+        ]
+    },
+    {
+        "question": "Why is the dot product scaled by the square root of dk?",
+        "pages": [
+            4
+        ]
+    },
+    {
+        "question": "How many GPUs was the model trained on and for how long?",
+        "pages": [
+            7,
+            8
+        ]
+    },
+    {
+        "question": "What label smoothing value was used?",
+        "pages": [
+            7
+        ]
+    },
+    {
+        "question": "What is the dimension of the model, d_model?",
+        "pages": [
+            3,
+            5
+        ]
+    },
+    {
+        "question": "What is the inner dimension of the feed-forward network?",
+        "pages": [
+            5
+        ]
+    },
+    {
+        "question": "How does the decoder prevent positions from attending to future positions?",
+        "pages": [
+            3,
+            5
+        ]
+    },
+    {
+        "question": "What are queries, keys and values in scaled dot-product attention?",
+        "pages": [
+            3,
+            4
+        ]
+    },
+    {
+        "question": "Why is multi-head attention better than a single attention head?",
+        "pages": [
+            4,
+            5
+        ]
+    },
+    {
+        "question": "How are the input embeddings scaled before adding positional encoding?",
+        "pages": [
+            5,
+            6
+        ]
+    },
+    {
+        "question": "What is the computational complexity of self-attention compared to recurrent layers?",
+        "pages": [
+            6
+        ]
+    },
+    {
+        "question": "How many sentence pairs were in the English to German training data?",
+        "pages": [
+            7
+        ]
+    },
+    {
+        "question": "How many sentence pairs were in the English to French training data?",
+        "pages": [
+            7
+        ]
+    },
+    {
+        "question": "What vocabulary size did byte-pair encoding produce?",
+        "pages": [
+            7
+        ]
+    },
+    {
+        "question": "How many tokens were in each training batch?",
+        "pages": [
+            7
+        ]
+    },
+    {
+        "question": "What learning rate schedule and warmup steps were used?",
+        "pages": [
+            7
+        ]
+    },
+    {
+        "question": "How many training steps did the base model take?",
+        "pages": [
+            7,
+            8
+        ]
+    },
+    {
+        "question": "How many parameters does the base model have?",
+        "pages": [
+            8
+        ]
+    },
+    {
+        "question": "How many parameters does the big model have?",
+        "pages": [
+            8
+        ]
+    },
+    {
+        "question": "What beam size and length penalty were used during inference?",
+        "pages": [
+            8
+        ]
+    },
+    {
+        "question": "How were checkpoints averaged for the final model?",
+        "pages": [
+            8
+        ]
+    },
+    {
+        "question": "What results did the Transformer get on English constituency parsing?",
+        "pages": [
+            9
+        ]
+    },
+    {
+        "question": "What future work do the authors propose in the conclusion?",
+        "pages": [
+            9
+        ]
+    },
+    {
+        "question": "What do the attention visualizations in the appendix show?",
+        "pages": [
+            13,
+            14,
+            15
+        ]
+    }
+]

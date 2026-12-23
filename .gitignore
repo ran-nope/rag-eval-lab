@@ -1,0 +1,3 @@
+.venv/
+__pycanche__/
+data/*.pdf
