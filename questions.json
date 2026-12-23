@@ -144,31 +144,31 @@
         "question": "How many training steps did the base model take?",
         "pages": [
             7,
-            8
+            9
         ]
     },
     {
         "question": "How many parameters does the base model have?",
         "pages": [
-            8
+            9
         ]
     },
     {
         "question": "How many parameters does the big model have?",
         "pages": [
-            8
+            9
         ]
     },
     {
         "question": "What beam size and length penalty were used during inference?",
         "pages": [
-            8
+            9
         ]
     },
     {
         "question": "How were checkpoints averaged for the final model?",
         "pages": [
-            8
+            9
         ]
     },
     {

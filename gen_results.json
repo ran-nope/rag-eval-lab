@@ -1,0 +1,548 @@
+[
+  {
+    "question": "What BLEU score did the model achieve on English to German translation?",
+    "expected_pages": [
+      1,
+      8
+    ],
+    "retrieved_pages": [
+      8,
+      1,
+      1
+    ],
+    "answer": "The model achieved a BLEU score of 28.4 on the WMT 2014 English-to-German translation task. [p. 8]",
+    "cited_pages": [
+      8
+    ],
+    "abstained": false
+  },
+  {
+    "question": "What BLEU score did the model achieve on English to French translation?",
+    "expected_pages": [
+      1,
+      8
+    ],
+    "retrieved_pages": [
+      1,
+      8,
+      1
+    ],
+    "answer": "Our model establishes a new single-model state-of-the-art BLEU score of 41.8 on the WMT 2014 English-to-French translation task. [p. 1]",
+    "cited_pages": [
+      1
+    ],
+    "abstained": false
+  },
+  {
+    "question": "How many attention heads does the model use?",
+    "expected_pages": [
+      4,
+      5
+    ],
+    "retrieved_pages": [
+      5,
+      15,
+      9
+    ],
+    "answer": "The model uses 8 parallel attention layers, or heads. [p. 5]",
+    "cited_pages": [
+      5
+    ],
+    "abstained": false
+  },
+  {
+    "question": "How is positional information added to the input embeddings?",
+    "expected_pages": [
+      6
+    ],
+    "retrieved_pages": [
+      6,
+      9,
+      6
+    ],
+    "answer": "[positional encodings] are added to the input embeddings at the bottoms of the encoder and decoder stacks. The positional encodings have the same dimension dmodel as the embeddings, so that the two can be summed.",
+    "cited_pages": [],
+    "abstained": false
+  },
+  {
+    "question": "Which optimizer was used for training and what were its beta values?",
+    "expected_pages": [
+      7
+    ],
+    "retrieved_pages": [
+      7,
+      7,
+      7
+    ],
+    "answer": "The optimizer used for training was Adam, with beta values of \u03b21 = 0.9, \u03b22 = 0.98, and \u03f5 = 10\u22129. [p. 7]",
+    "cited_pages": [
+      7
+    ],
+    "abstained": false
+  },
+  {
+    "question": "What dropout rate was applied during training?",
+    "expected_pages": [
+      7
+    ],
+    "retrieved_pages": [
+      8,
+      7,
+      8
+    ],
+    "answer": "The dropout rate applied during training was Pdrop = 0.1. [p. 8]",
+    "cited_pages": [
+      8
+    ],
+    "abstained": false
+  },
+  {
+    "question": "How many layers are in the encoder and decoder stacks?",
+    "expected_pages": [
+      3
+    ],
+    "retrieved_pages": [
+      3,
+      6,
+      3
+    ],
+    "answer": "The encoder is composed of a stack of N = 6 identical layers. [p. 3]",
+    "cited_pages": [
+      3
+    ],
+    "abstained": false
+  },
+  {
+    "question": "Why is the dot product scaled by the square root of dk?",
+    "expected_pages": [
+      4
+    ],
+    "retrieved_pages": [
+      4,
+      4,
+      4
+    ],
+    "answer": "The dot product is scaled by the square root of dk to counteract the effect of the dot products growing large in magnitude for large values of dk, which can push the softmax function into regions where it has extremely small gradients. [p. 4]",
+    "cited_pages": [
+      4
+    ],
+    "abstained": false
+  },
+  {
+    "question": "How many GPUs was the model trained on and for how long?",
+    "expected_pages": [
+      7,
+      8
+    ],
+    "retrieved_pages": [
+      8,
+      2,
+      7
+    ],
+    "answer": "The model was trained on 8 P100 GPUs, and it took 12 hours to train the base models. [p. 8]",
+    "cited_pages": [
+      8
+    ],
+    "abstained": false
+  },
+  {
+    "question": "What label smoothing value was used?",
+    "expected_pages": [
+      7
+    ],
+    "retrieved_pages": [
+      8,
+      4,
+      9
+    ],
+    "answer": "The label smoothing value used was \u03f5ls = 0.1 [p. 4].",
+    "cited_pages": [
+      4
+    ],
+    "abstained": false
+  },
+  {
+    "question": "What is the dimension of the model, d_model?",
+    "expected_pages": [
+      3,
+      5
+    ],
+    "retrieved_pages": [
+      3,
+      6,
+      6
+    ],
+    "answer": "The dimension of the model, d_model, is 512 [p. 3].",
+    "cited_pages": [
+      3
+    ],
+    "abstained": false
+  },
+  {
+    "question": "What is the inner dimension of the feed-forward network?",
+    "expected_pages": [
+      5
+    ],
+    "retrieved_pages": [
+      5,
+      4,
+      6
+    ],
+    "answer": "The inner dimension of the feed-forward network is not explicitly stated in the context provided. [p. 5]",
+    "cited_pages": [
+      5
+    ],
+    "abstained": false
+  },
+  {
+    "question": "How does the decoder prevent positions from attending to future positions?",
+    "expected_pages": [
+      3,
+      5
+    ],
+    "retrieved_pages": [
+      3,
+      5,
+      5
+    ],
+    "answer": "The decoder prevents positions from attending to future positions by modifying the self-attention sub-layer in the decoder stack to ensure that each position can only attend to all positions in the decoder up to and including that position. This is done to preserve the auto-regressive property and mimic typical encoder-decoder attention mechanisms in sequence-to-sequence models. [p. 5]",
+    "cited_pages": [
+      5
+    ],
+    "abstained": false
+  },
+  {
+    "question": "What are queries, keys and values in scaled dot-product attention?",
+    "expected_pages": [
+      3,
+      4
+    ],
+    "retrieved_pages": [
+      4,
+      4,
+      4
+    ],
+    "answer": "Queries, keys, and values in scaled dot-product attention are projected versions of the queries, keys, and values, respectively, before performing the attention function. [p. 4]",
+    "cited_pages": [
+      4
+    ],
+    "abstained": false
+  },
+  {
+    "question": "Why is multi-head attention better than a single attention head?",
+    "expected_pages": [
+      4,
+      5
+    ],
+    "retrieved_pages": [
+      9,
+      5,
+      2
+    ],
+    "answer": "Multi-head attention is better than a single attention head because it allows the model to attend to different parts of the input sequence independently and combine the attention weights. This leads to improved performance and better context understanding. [p. 5]",
+    "cited_pages": [
+      5
+    ],
+    "abstained": false
+  },
+  {
+    "question": "How are the input embeddings scaled before adding positional encoding?",
+    "expected_pages": [
+      5,
+      6
+    ],
+    "retrieved_pages": [
+      6,
+      9,
+      8
+    ],
+    "answer": "The input embeddings are scaled to the same dimension as the positional encodings, which is dmodel, so that they can be summed together. [p. 6]",
+    "cited_pages": [
+      6
+    ],
+    "abstained": false
+  },
+  {
+    "question": "What is the computational complexity of self-attention compared to recurrent layers?",
+    "expected_pages": [
+      6
+    ],
+    "retrieved_pages": [
+      6,
+      6,
+      6
+    ],
+    "answer": "[p. 6] In terms of computational complexity, self-attention layers are faster than recurrent layers when the sequence length is considered.",
+    "cited_pages": [
+      6
+    ],
+    "abstained": false
+  },
+  {
+    "question": "How many sentence pairs were in the English to German training data?",
+    "expected_pages": [
+      7
+    ],
+    "retrieved_pages": [
+      7,
+      7,
+      1
+    ],
+    "answer": "4.5 million sentence pairs [p. 7]",
+    "cited_pages": [
+      7
+    ],
+    "abstained": false
+  },
+  {
+    "question": "How many sentence pairs were in the English to French training data?",
+    "expected_pages": [
+      7
+    ],
+    "retrieved_pages": [
+      7,
+      7,
+      7
+    ],
+    "answer": "The English to French training data consisted of about 36 million sentence pairs. [p. 7]",
+    "cited_pages": [
+      7
+    ],
+    "abstained": false
+  },
+  {
+    "question": "What vocabulary size did byte-pair encoding produce?",
+    "expected_pages": [
+      7
+    ],
+    "retrieved_pages": [
+      7,
+      7,
+      9
+    ],
+    "answer": "byte-pair encoding produced a shared source-target vocabulary of about 37,000 tokens. [p. 7]",
+    "cited_pages": [
+      7
+    ],
+    "abstained": false
+  },
+  {
+    "question": "How many tokens were in each training batch?",
+    "expected_pages": [
+      7
+    ],
+    "retrieved_pages": [
+      7,
+      7,
+      9
+    ],
+    "answer": "Each training batch contained approximately 25000 source tokens and 25000 target tokens. [p. 7]",
+    "cited_pages": [
+      7
+    ],
+    "abstained": false
+  },
+  {
+    "question": "What learning rate schedule and warmup steps were used?",
+    "expected_pages": [
+      7
+    ],
+    "retrieved_pages": [
+      7,
+      7,
+      7
+    ],
+    "answer": "The learning rate schedule was linearly increased for the first warmup_steps training steps, and then decreased proportionally to the inverse square root of the step number. The warmup_steps were set to 4000. [p. 7]",
+    "cited_pages": [
+      7
+    ],
+    "abstained": false
+  },
+  {
+    "question": "How many training steps did the base model take?",
+    "expected_pages": [
+      7,
+      9
+    ],
+    "retrieved_pages": [
+      7,
+      7,
+      8
+    ],
+    "answer": "The base model took about 100,000 steps or 12 hours of training. [p. 7]",
+    "cited_pages": [
+      7
+    ],
+    "abstained": false
+  },
+  {
+    "question": "How many parameters does the base model have?",
+    "expected_pages": [
+      9
+    ],
+    "retrieved_pages": [
+      9,
+      8,
+      8
+    ],
+    "answer": "I don't know based on the document.",
+    "cited_pages": [],
+    "abstained": true
+  },
+  {
+    "question": "How many parameters does the big model have?",
+    "expected_pages": [
+      9
+    ],
+    "retrieved_pages": [
+      8,
+      8,
+      7
+    ],
+    "answer": "I don't know based on the document.",
+    "cited_pages": [],
+    "abstained": true
+  },
+  {
+    "question": "What beam size and length penalty were used during inference?",
+    "expected_pages": [
+      9
+    ],
+    "retrieved_pages": [
+      8,
+      10,
+      9
+    ],
+    "answer": "[p. 8] We used beam search with a beam size of 4 and length penalty \u03b1 = 0.6 [38].",
+    "cited_pages": [
+      8
+    ],
+    "abstained": false
+  },
+  {
+    "question": "How were checkpoints averaged for the final model?",
+    "expected_pages": [
+      9
+    ],
+    "retrieved_pages": [
+      8,
+      7,
+      9
+    ],
+    "answer": "The checkpoints were averaged for the final model. [p. 8]",
+    "cited_pages": [
+      8
+    ],
+    "abstained": false
+  },
+  {
+    "question": "What results did the Transformer get on English constituency parsing?",
+    "expected_pages": [
+      9
+    ],
+    "retrieved_pages": [
+      9,
+      1,
+      10
+    ],
+    "answer": "[p. 10] Table 4: The Transformer generalizes well to English constituency parsing (Results are on Section 23 of WSJ) Parser Training WSJ 23 F1 Vinyals & Kaiser el al. (2014) [37] WSJ only, discriminative 88.3 Petrov et al. (2006) [29] WSJ only, discriminative 90.4 Zhu et al.",
+    "cited_pages": [
+      10
+    ],
+    "abstained": false
+  },
+  {
+    "question": "What future work do the authors propose in the conclusion?",
+    "expected_pages": [
+      9
+    ],
+    "retrieved_pages": [
+      10,
+      7,
+      10
+    ],
+    "answer": "The authors propose future work in the conclusion by applying attention-based models to other tasks. [p. 10]",
+    "cited_pages": [
+      10
+    ],
+    "abstained": false
+  },
+  {
+    "question": "What do the attention visualizations in the appendix show?",
+    "expected_pages": [
+      13,
+      14,
+      15
+    ],
+    "retrieved_pages": [
+      7,
+      5,
+      14
+    ],
+    "answer": "The attention visualizations in the appendix show examples of attention distributions from the models, highlighting how individual attention heads learn to perform different tasks and exhibit behavior related to the syntactic and semantic structure of the sentences. [p. 7]",
+    "cited_pages": [
+      7
+    ],
+    "abstained": false
+  },
+  {
+    "question": "What is the capital of France?",
+    "expected_pages": [],
+    "retrieved_pages": [
+      14,
+      15,
+      1
+    ],
+    "answer": "I don't know based on the document.",
+    "cited_pages": [],
+    "abstained": true
+  },
+  {
+    "question": "Who won the FIFA World Cup in 2018?",
+    "expected_pages": [],
+    "retrieved_pages": [
+      2,
+      5,
+      10
+    ],
+    "answer": "I don't know based on the document.",
+    "cited_pages": [],
+    "abstained": true
+  },
+  {
+    "question": "What is the boiling point of water?",
+    "expected_pages": [],
+    "retrieved_pages": [
+      8,
+      7,
+      7
+    ],
+    "answer": "I don't know based on the document.",
+    "cited_pages": [],
+    "abstained": true
+  },
+  {
+    "question": "How many moons does Jupiter have?",
+    "expected_pages": [],
+    "retrieved_pages": [
+      14,
+      7,
+      7
+    ],
+    "answer": "I don't know based on the document.",
+    "cited_pages": [],
+    "abstained": true
+  },
+  {
+    "question": "What year was the Eiffel Tower built?",
+    "expected_pages": [],
+    "retrieved_pages": [
+      6,
+      9,
+      15
+    ],
+    "answer": "I don't know based on the document.",
+    "cited_pages": [],
+    "abstained": true
+  }
+]

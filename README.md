@@ -85,7 +85,44 @@ Invoke-WebRequest -Uri "https://arxiv.org/pdf/1706.03762v7" -OutFile "data\atten
 python eval.py        # chunk-size sweep
 python bm25_eval.py   # dense vs BM25 vs hybrid
 ```
+Sentence-aware chunking (whole sentences packed to ~300 chars, no
+overlap; 165 chunks, avg 238 chars):
 
+| Method | Recall@3 | MRR   |
+|--------|---------:|------:|
+| Dense  | 0.93     | 0.822 |
+| BM25   | 0.87     | 0.783 |
+| Hybrid | 0.93     | 0.861 |
+
+- **Sentence-aware chunking moved the parts, not the whole.** Dense
+  recall rose (0.87 → 0.93) while BM25 fell on both metrics, likely
+  because removing overlap leaves boundary terms in only one chunk.
+  Hybrid was identical (0.93 / 0.861) under both chunking strategies.
+
+Generation (qwen2.5:1.5b via Ollama, hybrid retrieval, temperature 0;
+30 answerable + 5 unanswerable questions):
+
+| Metric | Result |
+|--------|-------:|
+| Citation present | 27/30 |
+| Citation points to a retrieved page | 27/30 |
+| Abstained on answerable | 2/30 |
+| Abstained on unanswerable | 5/5 |
+| Fully correct (manual judgement) | 18/30 |
+| Partially correct | 7/30 |
+| Wrong | 3/30 |
+
+- **The model copied the prompt's example citation.** With the format
+  shown as "[p. 3]", all 3 invalid citations were literally [p. 3].
+  Changing the example to "[p. N]" eliminated invalid citations
+  (24/30 → 27/30 valid). Small models copy concrete examples,
+  including the parts you didn't mean as content.
+- **Tables break sentence-aware chunking.** The ablation table has no
+  sentence breaks, so it became one 627-char chunk. Both parameter
+  questions (65M/213M, inside that table) abstained: one retrieved
+  the table but the model couldn't parse the number soup, the other
+  never retrieved it. Numeric extraction from clean sentences was
+  near-perfect; conceptual answers were vague paraphrases.
 ## Roadmap
 
 - [ ] Sentence-aware chunking comparison
