@@ -6,6 +6,6 @@ retriever = HybridRetriever("data/attention.pdf")
 question = " ".join(sys.argv[1:]) or (
     "What BLEU score did the model achieve on English to German translation?"
 )
-answer, pages = answer_question(retriever, question)
+answer, results = answer_question(retriever, question)
 print(answer)
-print("\n--- retrieved pages:", pages)
+print("\n--- retrieved pages:", [c["page"] for c in results])

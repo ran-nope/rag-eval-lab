@@ -1,0 +1,74 @@
+.app {
+  max-width: 720px;
+  margin: 3rem auto;
+  padding: 0 1rem;
+  font-family: system-ui, sans-serif;
+  text-align: left;
+}
+
+.subtitle {
+  color: #666;
+}
+
+.ask-form {
+  display: flex;
+  gap: 0.5rem;
+  margin: 1.5rem 0;
+}
+
+.ask-form input {
+  flex: 1;
+  padding: 0.7rem;
+  font-size: 1rem;
+}
+
+.ask-form button {
+  padding: 0.7rem 1.2rem;
+  font-size: 1rem;
+  cursor: pointer;
+}
+
+.result {
+  border: 1px solid #ddd;
+  border-radius: 8px;
+  padding: 1rem;
+}
+
+.answer {
+  font-size: 1.1rem;
+  margin: 0 0 0.5rem;
+}
+
+.pages {
+  color: #666;
+  margin: 0;
+  font-size: 0.9rem;
+}
+
+.error {
+  color: #b00020;
+}
+
+.chunk {
+  border-top: 1px solid #333;
+  padding: 0.6rem 0;
+  font-size: 0.9rem;
+  color: #bbb;
+}
+
+.dashboard {
+  margin-top: 3rem;
+}
+
+.dashboard table {
+  width: 100%;
+  border-collapse: collapse;
+  margin-bottom: 1.5rem;
+}
+
+.dashboard th,
+.dashboard td {
+  border: 1px solid #333;
+  padding: 0.5rem 0.7rem;
+  text-align: left;
+}

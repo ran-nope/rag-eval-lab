@@ -36,4 +36,4 @@ Answer:"""
     )
     with urllib.request.urlopen(req) as resp:
         answer = json.loads(resp.read())["response"].strip()
-    return answer, [c["page"] for c in results]
+    return answer, results

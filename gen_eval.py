@@ -17,7 +17,8 @@ with open("questions.json") as f:
 
 rows = []
 for item in questions:
-    answer, pages = answer_question(retriever, item["question"])
+    answer, results = answer_question(retriever, item["question"])
+    pages = [c["page"] for c in results]
     cited = [int(p) for p in re.findall(r"\[p\. (\d+)\]", answer)]
     rows.append({
         "question": item["question"],
@@ -31,7 +32,8 @@ for item in questions:
         f"Q: {item['question']}\nA: {answer}\n   retrieved {pages} cited {cited}\n")
 
 for q in UNANSWERABLE:
-    answer, pages = answer_question(retriever, q)
+    answer, results = answer_question(retriever, q)
+    pages = [c["page"] for c in results]
     rows.append({
         "question": q,
         "expected_pages": [],

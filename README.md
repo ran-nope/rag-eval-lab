@@ -121,6 +121,24 @@ Generation (qwen2.5:1.5b via Ollama, hybrid retrieval, temperature 0;
   the table but the model couldn't parse the number soup, the other
   never retrieved it. Numeric extraction from clean sentences was
   near-perfect; conceptual answers were vague paraphrases.
+
+### Run the app
+
+Backend (with Ollama running and `qwen2.5:1.5b` pulled):
+
+​```powershell
+uvicorn api:app --reload
+​```
+
+Frontend, in a second terminal:
+
+​```powershell
+cd frontend
+npm install
+npm run dev
+​```
+
+Then open http://localhost:5173 — ask a question, see the cited answer, the retrieved chunks, and the evaluation dashboard.
 ## Roadmap
 
 - [x] Sentence-aware chunking comparison
