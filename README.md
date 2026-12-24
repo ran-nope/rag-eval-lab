@@ -68,10 +68,8 @@ Retrieval method (300-char chunks, 30 questions):
   single question flipping, so treat rankings as directional.
 - Labels are page-level: a retrieved chunk on the correct page may
   still not contain the answer. Answer-span labels would be stricter.
-- Character-based chunking cuts mid-sentence; sentence-aware chunking
-  is untested.
-- No generation step yet — this measures retrieval only, which is the
-  part most RAG demos skip.
+- Character-based chunking cuts mid-sentence; 
+
 
 ## Run it
 
@@ -125,7 +123,7 @@ Generation (qwen2.5:1.5b via Ollama, hybrid retrieval, temperature 0;
   near-perfect; conceptual answers were vague paraphrases.
 ## Roadmap
 
-- [ ] Sentence-aware chunking comparison
-- [ ] Answer-span labels and a larger question set
-- [ ] Local LLM generation (Ollama) with citation faithfulness checks
-- [ ] FastAPI + React interface with an evaluation dashboard
+- [x] Sentence-aware chunking comparison
+- [x] Answer-span labels and a larger question set
+- [x] Local LLM generation (Ollama) with citation faithfulness checks
+- [x] FastAPI + React interface with an evaluation dashboard
