@@ -1,4 +1,3 @@
-markdown
 # RAG Evaluation Lab
 
 [
